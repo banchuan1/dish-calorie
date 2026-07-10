@@ -1,0 +1,7 @@
+gradio
+opencv-python
+numpy
+Pillow
+matplotlib
+ultralytics
+requests
